@@ -5198,5 +5198,60 @@
     "added": 4,
     "skipped": 2,
     "mode": "topup"
+  },
+  {
+    "ts": "2026-12-02T23:08:07.463Z",
+    "subject": "gk",
+    "topic": "Current Affairs — 2026-12-02",
+    "branch": null,
+    "model": "deepseek-chat",
+    "provider": "deepseek",
+    "day": null,
+    "moduleId": "gen-gk-current-affairs-2026-12-02-mx6qlac5",
+    "requested": 6,
+    "added": 6,
+    "skipped": 0
+  },
+  {
+    "ts": "2026-12-02T23:08:18.851Z",
+    "subject": "gk",
+    "topic": "General Science — Physics, Chemistry, Biology",
+    "branch": null,
+    "model": "deepseek-chat",
+    "provider": "deepseek",
+    "day": null,
+    "moduleId": "gen-gk-general-science-physics-chemistry-biology-mu2akrog",
+    "requested": 6,
+    "added": 3,
+    "skipped": 3,
+    "mode": "topup"
+  },
+  {
+    "ts": "2026-12-02T23:08:31.871Z",
+    "subject": "gk",
+    "topic": "Indian Economy — Budget, RBI & Banking",
+    "branch": null,
+    "model": "deepseek-chat",
+    "provider": "deepseek",
+    "day": null,
+    "moduleId": "gen-gk-indian-economy-budget-rbi-banking-mu2akh6a",
+    "requested": 6,
+    "added": 3,
+    "skipped": 3,
+    "mode": "topup"
+  },
+  {
+    "ts": "2026-12-02T23:08:44.295Z",
+    "subject": "reason",
+    "topic": "Analogy",
+    "branch": null,
+    "model": "deepseek-chat",
+    "provider": "deepseek",
+    "day": null,
+    "moduleId": "gen-reason-analogy-mttpu5bj",
+    "requested": 6,
+    "added": 6,
+    "skipped": 0,
+    "mode": "topup"
   }
 ]
